@@ -1,0 +1,35 @@
+.app-container {
+  min-height: 100vh;
+  background-color: #0a0a0a;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.app-content {
+  width: 100%;
+  max-width: 600px;
+  padding-bottom: 30px;
+}
+
+.app-header {
+  text-align: center;
+  padding: 20px;
+  border-bottom: 1px solid #1a1a1a;
+  margin-bottom: 0;
+}
+
+.app-title {
+  font-size: 36px;
+  font-weight: bold;
+  color: #00ff88;
+  margin: 0 0 5px 0;
+}
+
+.app-subtitle {
+  font-size: 14px;
+  color: #888;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin: 0;
+}

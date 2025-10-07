@@ -1,0 +1,91 @@
+.tap-tempo-container {
+  padding: 20px;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.tap-tempo-title {
+  font-size: 16px;
+  font-weight: bold;
+  color: #888;
+  margin: 0 0 12px 0;
+  text-align: center;
+}
+
+.tap-button {
+  width: 100%;
+  background-color: #1a1a1a;
+  height: 120px;
+  border-radius: 12px;
+  border: 1px solid #00ff88;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 10px 0;
+  cursor: pointer;
+  transition: transform 0.1s, background-color 0.1s;
+}
+
+.tap-button:hover {
+  background-color: #1f1f1f;
+}
+
+.tap-button:active {
+  transform: scale(0.98);
+  background-color: #252525;
+}
+
+.tap-button-text {
+  font-size: 32px;
+  font-weight: bold;
+  color: #00ff88;
+  letter-spacing: 3px;
+}
+
+.tap-count {
+  font-size: 12px;
+  color: #888;
+  margin-top: 5px;
+}
+
+.bpm-display {
+  text-align: center;
+  margin: 12px 0;
+}
+
+.bpm-label {
+  font-size: 12px;
+  color: #888;
+  margin: 0 0 5px 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.bpm-value {
+  font-size: 32px;
+  font-weight: bold;
+  color: #00ff88;
+  margin: 0;
+}
+
+.reset-button {
+  width: 100%;
+  background-color: #0a0a0a;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  color: #666;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background-color 0.2s;
+}
+
+.reset-button:hover {
+  background-color: #1a1a1a;
+}
+
+.reset-button:active {
+  background-color: #0f0f0f;
+}
